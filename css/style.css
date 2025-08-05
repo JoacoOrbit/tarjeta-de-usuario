@@ -1,0 +1,43 @@
+* {
+    font-family: 'MS Sans Serif';
+}
+
+.main {
+    width: 600px;
+    position:relative;
+}
+.content{
+    padding: 0px 30px;
+}
+.blue {
+    background-color:deepskyblue;
+    border-radius: 10px 10px 0px 0px;
+    height: 100px;
+    margin-bottom: 120px;
+}
+img {
+    width: 150px;
+    border-radius: 50%;
+    border: 3px white solid;
+    position:absolute;
+    top: 50px;
+    left: 40px;
+}
+
+h1 {
+    color:rgb(56, 56, 56);
+}
+
+.text {
+    color: gray;
+}
+
+.subtitle {
+    color: rgb(83, 83, 83);
+}
+
+button {
+    border: none;
+    background-color: rgb(221, 221, 221);
+    padding: 10px 15px;
+}
